@@ -5,6 +5,8 @@ import Footer from './components/Footer'
 
 const About = React.lazy(() => import('./pages/About'))
 const MyCanJourney = React.lazy(() => import('./pages/MyCanJourney'))
+const Products = React.lazy(() => import('./pages/Products'))
+const Cosmetics = React.lazy(() => import('./pages/Cosmetics'))
 const Home = React.lazy(() => import('./pages/Home'))
 const Contact = React.lazy(() => import('./pages/Contact'))
 const DesignSystem = React.lazy(() => import('./pages/DesignSystem'))
@@ -32,6 +34,8 @@ export default function App(){
             <Route path="/design-system" element={<DesignSystem/>} />
             <Route path="/solutions" element={<Solutions/>} />
             <Route path="/about" element={<About/>} />
+            <Route path="/products" element={<Products/>} />
+            <Route path="/products/cosmetics" element={<Cosmetics/>} />
             <Route path="/products/mycanjourney" element={<MyCanJourney/>} />
             <Route path="/case-studies/*" element={<Navigate to="/products/mycanjourney" replace/>} />
             <Route path="/blog" element={<Blog/>} />
